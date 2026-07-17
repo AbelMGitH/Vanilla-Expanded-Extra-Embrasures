@@ -377,6 +377,7 @@ MigrationBackup/
 FodyWeavers.xsd
 
 # VS Code files for those working on multiple tools
+.vs/*
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
@@ -396,4 +397,8 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
-.vscode/settings.json
+
+# Ignore reference files
+/Reference_
+# Ignore all DDS texture files
+*.dds
