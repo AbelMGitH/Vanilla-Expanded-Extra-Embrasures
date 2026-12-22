@@ -2,7 +2,6 @@
 <Configuration>
   <Excluded>
     <exclude>.git</exclude>
-    <exclude>.vscode</exclude>
     <exclude>README.md</exclude>
     <exclude>Source</exclude>
   </Excluded>
